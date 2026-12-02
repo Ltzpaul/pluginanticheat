@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+}
+
+group = 'vn.ltzcore'
+version = '0.5.21-Haven-ACBan'
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'papermc'
+        url = 'https://repo.papermc.io/repository/maven-public/'
+    }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+}
+
+jar {
+    archiveBaseName = 'LTZCore'
+    archiveVersion = project.version
+}
+
+compileJava {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+

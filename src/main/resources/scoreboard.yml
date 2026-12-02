@@ -1,0 +1,17 @@
+enabled: true
+update-interval-ticks: 20
+title: '&b✦ &6&lHAVEN SMP &b✦'
+lines:
+  - '&8   %date% • %time%'
+  - '&8 '
+  - ' &e★ &7Rank: %rank%'
+  - ' &b⚑ &7Team: %team%'
+  - '&8  '
+  - ' &a$ &7Money: &a$%balance_compact%'
+  - ' &d✦ &7Shards: &d%shards_compact%'
+  - ' &c⚔ &7K/D: &f%kills% &8/ &c%deaths%'
+  - ' &9◆ &7Playtime: &f%playtime%'
+  - '&8   '
+  - ' &a● &7Online: &f%online%'
+  - '&8    '
+  - '   &bhavens.mcsmp.club'
